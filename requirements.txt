@@ -1,0 +1,4 @@
+pandas
+numpy
+scikit-learn
+xgboost  # optional; script will fallback to sklearn if not present

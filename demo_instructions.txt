@@ -1,0 +1,9 @@
+
+Demo recording checklist for LinkedIn upload:
+1) Short intro (10-20s): project title and your name.
+2) Show folder structure and README.
+3) Run `python train.py` (screen-record terminal) and show training_report.txt.
+4) Run `python predict.py` to show sample predictions.
+5) Briefly explain model choices (Logistic Regression baseline, GBM/XGBoost for performance).
+6) Mention next steps: feature engineering, hyperparameter tuning, cross-validation, SHAP-based explainability.
+Record ~2-4 minutes and upload to LinkedIn. Paste the LinkedIn post URL into your project submission.
